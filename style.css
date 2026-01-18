@@ -1,0 +1,101 @@
+*
+{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.backimg
+{
+    height: 100vh;
+    width: 100%;
+    background-image: url(./map.webp);
+    background-size: cover;
+    background-position: center;
+    position: fixed;
+}
+
+.box
+{
+    width: 35%;
+    margin-left: 32%;
+    border: 1px solid black;
+    padding: 20px;
+    margin-top: 200px;
+    background-color: white;
+}
+
+.text
+{
+    display: flex;
+    justify-content: center;
+    margin-left: 1px;
+}
+
+.mail
+{
+    height: 20px;
+    width: 90%;
+    margin-left: 5%;
+    gap: 5px;
+}
+
+#msg
+{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.btn
+{
+    height: 28px;
+   width: 90%;
+   margin-left: 5%;
+   background-color: blue;
+   color: white;
+}
+
+
+
+
+/* media query */
+
+/* mobile */
+@media (max-width:600px)
+{
+     .box
+    {
+        width: 90%;
+        margin-left: 15px;
+        margin-top: 300px;
+        transform: none;
+        bottom: 0;
+    }
+
+
+    .backimg
+    {
+        padding-bottom: 20px;
+        position:fixed;
+    }
+
+    .text
+    {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .mail,
+    #msg,
+    .btn
+    {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    #msg
+    {
+        min-height: 80px;
+    }
+}
+
